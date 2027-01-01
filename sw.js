@@ -1,4 +1,4 @@
-var CACHE = "steel-grade-gacha-v101";
+var CACHE = "steel-grade-gacha-v102";
 var ASSETS = ["./", "./index.html", "./manifest.webmanifest",
               "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png"];
 
